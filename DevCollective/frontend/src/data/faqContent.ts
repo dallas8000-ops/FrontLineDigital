@@ -43,8 +43,8 @@ export const faqItems: FaqItem[] = [
     answer: `Fixed-price work is paid upfront once the written scope is agreed. International clients pay by card through Stripe, and clients in Uganda can pay by mobile money. Payment details are sent with your written scope, never before. If anyone asks you to pay before you have a written scope from me, contact me at ${contactInfo.email} before sending anything.`,
   },
   {
-    question: 'Do you work with clients outside Uganda?',
-    answer: `Yes. I am a U.S. citizen based in Kampala, Uganda, and I work remotely with clients worldwide. Call ${contactInfo.phone}, message on WhatsApp, or email ${contactInfo.email}.`,
+    question: 'Do you work with clients outside the United States?',
+    answer: `Yes. I am based in Wimauma, Florida, and I work remotely with clients worldwide. Call ${contactInfo.phone}, message on WhatsApp, or email ${contactInfo.email}.`,
   },
   {
     question: 'Can I see working software before I hire you?',

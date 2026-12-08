@@ -4,7 +4,9 @@ export const contactInfo = {
   whatsappHref: 'https://wa.me/16562455253',
   email: 'barney@gilliomfrontlinedigital.com',
   emailHref: 'mailto:barney@gilliomfrontlinedigital.com',
-  location: 'Based in Kampala, Uganda · U.S. citizen · Available remotely worldwide',
+  location: 'Based in Wimauma, Florida, United States · Available remotely worldwide',
+  streetAddress: '15191 Zircon Red Drive',
+  postalCode: '33598',
   youtubeHandle: '@MrDallas8000',
   youtubeHref: 'https://www.youtube.com/@MrDallas8000',
   /** Homepage demo video (YouTube: "Twelve Live Apps · One Engineer · Proof, Not Promises") */

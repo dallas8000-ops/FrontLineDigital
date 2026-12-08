@@ -4,7 +4,7 @@ export const business = {
   name: 'Gilliom Frontline Digital',
   owner: defaultProfile.profileName,
   tagline: 'Internal Tools & Operations Dashboards | Auth, Audit Logs, Tests & CI',
-  location: 'Kampala, Uganda (U.S. citizen) | Serving clients remotely worldwide',
+  location: 'Wimauma, Florida, United States | Serving clients remotely worldwide',
   heroHeadline: 'Automate the work that slows your operation down.',
   heroSubhead:
     'Fleet operations, logistics and back-office workflows still run on spreadsheets, WhatsApp and paper. I replace one of those workflows with working software in a fixed-price, two-week pilot, built on systems that are already live.',

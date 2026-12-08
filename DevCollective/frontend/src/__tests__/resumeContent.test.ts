@@ -4,7 +4,7 @@ import { business } from '../data/freelanceContent'
 describe('default resume content', () => {
   it('reflects the current ATS-optimized resume', () => {
     expect(defaultProfile.profileTitle).toBe('Full-Stack Software Engineer')
-    expect(defaultProfile.location).toBe('Kampala, Uganda · U.S. home of record: Wimauma, Florida')
+    expect(defaultProfile.location).toBe('Wimauma, Florida, United States')
     expect(defaultProfile.phone).toBe('(656) 245-5253')
     expect(defaultProfile.workAuthorization).toBe('U.S. citizen')
     expect(defaultProfile.remoteAvailability).toBe('Open to remote roles worldwide')
@@ -17,7 +17,7 @@ describe('default resume content', () => {
       period: 'Sept 2025 – Present',
     })
     expect(defaultSkills.find((group) => group.category === 'Payments & AI')?.items).toContain('Stripe API')
-    expect(business.location).toBe('Kampala, Uganda (U.S. citizen) | Serving clients remotely worldwide')
+    expect(business.location).toBe('Wimauma, Florida, United States | Serving clients remotely worldwide')
     expect(business.location).not.toContain('available for international roles')
     expect(business.heroSubhead).not.toMatch(/\b(?:12|13) production applications\b/i)
     expect(business.portfolioSectionTitle).not.toMatch(/\b(?:12|13)\b/)

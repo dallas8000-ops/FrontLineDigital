@@ -6,7 +6,9 @@ describe('initial document HTML', () => {
 
   it('contains useful portfolio and resume content before JavaScript runs', () => {
     expect(html).toContain('Gilliom Frontline Digital')
-    expect(html).toContain('Kampala, Uganda')
+    expect(html).toContain('Wimauma, Florida, United States')
+    expect(html).toContain('"streetAddress": "15191 Zircon Red Drive"')
+    expect(html).not.toContain('Based in Kampala')
     expect(html).toContain('Available remotely worldwide')
     expect(html).toContain('/profile')
     expect(html).toContain('/case-studies/dbops')

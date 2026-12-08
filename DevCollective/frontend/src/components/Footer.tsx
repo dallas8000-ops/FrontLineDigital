@@ -54,7 +54,8 @@ export default function Footer() {
             <h3 className="text-brand-gold text-xs font-bold uppercase tracking-widest mb-4">Contact</h3>
             <address className="not-italic text-brand-muted text-sm leading-relaxed space-y-1">
               <span className="block text-white/90">{business.owner}</span>
-              <span className="block">{contactInfo.location}</span>
+              <span className="block">{contactInfo.streetAddress}</span>
+              <span className="block">Wimauma, Florida {contactInfo.postalCode}, United States</span>
               <a href={contactInfo.phoneHref} className="block hover:text-brand-gold transition-colors">
                 {contactInfo.phone}
               </a>
@@ -100,7 +101,7 @@ export default function Footer() {
           <p>
             &copy; {new Date().getFullYear()} {business.name}. All rights reserved.
           </p>
-          <p>Deployed software · QA discipline · Kampala, Uganda</p>
+          <p>Deployed software · QA discipline · Wimauma, Florida, USA</p>
         </div>
       </div>
       <div className="brand-line-thin" />
