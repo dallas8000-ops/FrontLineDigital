@@ -117,3 +117,7 @@ Configured via `railway.toml`:
 - **Health check:** `/`
 
 Set the Railway service root directory to `DevCollective/frontend`.
+
+### Response headers
+
+`serve` reads its config from the folder it serves, so `public/serve.json` is copied into `dist/serve.json` at build time. That file sets the security headers (HSTS, `X-Content-Type-Options`, `X-Frame-Options`, `Referrer-Policy`, `Permissions-Policy`) and a `Content-Security-Policy-Report-Only`. Keep it in `public/`, not the repo root.
